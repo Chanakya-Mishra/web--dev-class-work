@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(213, 32, 213);
+            height: 100vh;
+            font-family: arial;
+
+        }
+
+        .dot {
+            display: flex;
+            height: 40px;
+            width: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            background-color: cyan;
+            animation: move 2s linear infinite;
+        }
+
+        .dot1{
+            background-color: aquamarine;
+        }
+        .dot2 {
+            translate: 100px;
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            background-color: rgb(86, 78, 211);
+
+        }
+
+
+        h2 {
+            text-align: center;
+            margin-top: 20%;
+            color: rgb(239, 242, 245);
+            animation: blink 2s infinite;
+        }
+
+        @keyframes blink {
+            from {
+                opacity: 1;
+            }
+
+            to {
+                opacity: 0
+            }
+        }
+
+        @keyframes move {
+            from {
+                transform: translateY(0)
+            }
+
+            to {
+                transform: translateY(-25px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dot">
+        <div class="dot" id="d1"></div>
+        <div class="dot" id="d2"></div>
+        <div class="dot" id="d3"></div>
+    </div>
+
+    <h2>This page is Loading....</h2>
+</body>
+
+</html>

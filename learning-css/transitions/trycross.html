@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plus Sign</title>
+    <style>
+        .plus {
+            position: relative;
+            width: 100px;
+            height: 100px;
+        }
+
+        /* Vertical bar */
+        .plus .vertical {
+            position: absolute;
+            top: 0;
+            left: 40px;
+            width: 20px;
+            height: 100px;
+            background-color: aqua;
+        }
+
+        /* Horizontal bar */
+        .plus .horizontal {
+            position: absolute;
+            top: 40px;
+            left: 0;
+            width: 100px;
+            height: 20px;
+            background-color: aqua;
+        }
+
+
+
+
+
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            transition: width 5s, height 5s, background-color 2s, transform 2s;
+
+        }
+
+        plus {
+            transition-property: linear;
+        }
+
+        con1 {
+            transition-property: ease;
+        }
+
+        con2 {
+            transition-property: ease-in;
+        }
+
+        con3 {
+            transition-property: ease-out;
+        }
+
+        div:hover {
+            width: 400px;
+            height: 400px;
+            background-color:rgb(171, 7, 7);
+            transform: translate(100%) rotate(1800deg);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="plus">
+        <div class="vertical"></div>
+        <div class="horizontal"></div>
+    </div>
+
+</body>
+
+</html>

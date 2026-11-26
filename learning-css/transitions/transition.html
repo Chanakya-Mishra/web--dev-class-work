@@ -1,42 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=], initial-scale=1.0">
     <title>transitions</title>
 
     <style>
-        div{
+        .plus {
+            position: relative;
+            width: 100px;
+            height: 100px;
+        }
+
+        /* Vertical bar */
+        .plus .vertical {
+            position: absolute;
+            top: 0;
+            left: 40px;
+            width: 20px;
+            height: 100px;
+            background-color: aqua;
+        }
+
+        /* Horizontal bar */
+        .plus .horizontal {
+            position: absolute;
+            top: 40px;
+            left: 0;
+            width: 100px;
+            height: 20px;
+            background-color: aqua;
+        }
+
+
+
+        div {
             width: 100px;
             height: 100px;
             background-color: cadetblue;
-            transition: width 1s, height 2s, background-color 2s , transform 2s;
-            border-radius: 10px;
+
+            transition: width 5s, height 5s, background-color 5s, transform 5s, border-radius 3s;
+
         }
 
-        con{
+        con {
             transition-property: linear;
         }
-        con1{
+
+        con1 {
             transition-property: ease;
         }
-        con2{
+
+        con2 {
             transition-property: ease-in;
         }
 
-        div:hover{
+        con3 {
+            transition-property: ease-out;
+        }
+
+        div:hover {
             width: 400px;
-            height: 200px;
+            height: 400px;
             background-color: aqua;
-            transform: rotate(180deg);
+            animation-name: chanakya;
+            animation-duration: 4s;
+            animation-iteration-count: 5;
+            transform: translate(100%, 50%) rotate(1800deg);
+            border-radius: 50%;
+        }
+
+
+        /* keyframes */
+        @keyframes chanakya {
+            from {
+                background-color: cadetblue;
+            }
+
+            to {
+                background-color: aqua;
+            }
         }
     </style>
 </head>
+
 <body>
+    <!-- <div class="plus">
+        <div class="vertical"></div>
+        <div class="horizontal"></div>
+    </div> -->
+    <br><br>
     <div class="con">linear</div>
     <br>
     <div class="con1">ease</div>
     <br>
     <div class="con2">ease-in</div>
+    <br>
+    <div class="con3">ease-out</div>
 </body>
+
 </html>
